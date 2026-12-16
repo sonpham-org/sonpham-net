@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Son Pham</title>
+  <meta name="description" content="Son Pham — Machine Learning Engineer & Researcher. Post-training, RL environments, inference systems, ARC Prize 2026 Gold, ex-Google & Meta.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('sonpham-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Minimal Academic Top Bar -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="site-id" href="#about">Son Pham</a>
+      <nav class="topnav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Timeline</a>
+        <a href="#research">Research &amp; ML</a>
+        <a href="#human-code">Human Code</a>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
+          <span class="label-dark">Dark</span>
+          <span class="label-light">Light</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <!-- ============================================================ -->
+    <!-- PROFILE / ABOUT ME (Karpathy / Jon Barron style)             -->
+    <!-- ============================================================ -->
+    <section class="profile" id="about">
+      <div class="profile-text">
+        <h1>Son Pham</h1>
+        <p class="subtitle">Machine Learning Engineer &amp; Researcher · Post-Training, RL &amp; Inference Systems</p>
+
+        <p>
+          I work on making models reason more reliably and making hardware work harder — mostly across RL post-training, inference engineering, and autonomous evaluation environments.
+        </p>
+        <p>
+          Previously, I spent six years at Google building real-time viewer-response ML models for YouTube's ad auction, worked on recommendations at Meta (Threads), and led software and ML engineering for cancer diagnostics at Cellens. I hold an M.S. in Artificial Intelligence from Johns Hopkins University and a B.S. in Computer Science &amp; Engineering alongside a B.A. in Studio Arts (minor in Mathematics) from Bucknell University.
+        </p>
+        <p>
+          Lately I have been focused on frontier ML competitions and open research — earning Gold in ARC Prize 2026 (ARC-AGI-3), Silver in ARC-AGI-2 and Orbit Wars, and post-training open models in the White Circle Halo Competition. I am currently looking for my next full-time research or engineering role on a frontier ML team.
+        </p>
+
+        <p class="profile-links mono">
+          <a href="mailto:contact@sonpham.net" id="emailLink">contact@sonpham.net</a>
+          <span class="sep">/</span>
+          <a href="https://github.com/sonpham-org" target="_blank" rel="noopener">GitHub</a>
+          <span class="sep">/</span>
+          <a href="https://www.kaggle.com/sonphamorg" target="_blank" rel="noopener">Kaggle</a>
+          <span class="sep">/</span>
+          <a href="https://x.com/sonphamnet" target="_blank" rel="noopener">X (Twitter)</a>
+          <span class="sep">/</span>
+          <a href="https://mlanthology.org/aaai/2018/pham2018aaai-playing/" target="_blank" rel="noopener">AAAI-18</a>
+          <span class="sep">/</span>
+          <a href="https://arc3.sonpham.net/games" target="_blank" rel="noopener">ARC-3</a>
+        </p>
+      </div>
+
+      <div class="profile-photo">
+        <img src="assets/son-avatar.jpg?v=2" alt="Portrait of Son Pham" width="184" height="184">
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ============================================================ -->
+    <!-- TIMELINE / EXPERIENCE & EDUCATION (Karpathy style)           -->
+    <!-- ============================================================ -->
+    <section class="sec" id="experience">
+      <h2>Timeline</h2>
+
+      <ol class="timeline">
+        <li>
+          <div class="tl-date mono">2025 – now</div>
+          <div class="tl-dot" aria-hidden="true"></div>
+          <div class="tl-content">
+            <strong>Independent ML Research &amp; Competitive AI</strong>
+            <p>
+              Full-time research across post-training, inference optimization, and self-improving agent arenas. Won Gold (11th / 4,923; 5th when play closed) in ARC-AGI-3, Silver in ARC-AGI-2, and Solo Silver in Orbit Wars; collaborated with <a href="https://keithtyser.com" target="_blank" rel="noopener">Keith Tyser</a> on Halo RL post-training and inference systems.
+            </p>
+          </div>
+        </li>
+
+        <li>
+          <div class="tl-date mono">2024 – now</div>
+          <div class="tl-dot" aria-hidden="true"></div>
+          <div class="tl-content">
+            <strong>Head of Software Engineering, Cellens</strong> <span class="muted">(Founding Advisor from 2024)</span>
+            <p>
+              Architected the end-to-end HIPAA-compliant ML pipeline from raw atomic-force microscopy scans to patient cancer classification, scaling processing throughput 30×.
+            </p>
+          </div>
+        </li>
+
+        <li>
+          <div class="tl-date mono">2024 – 2025</div>
+          <div class="tl-dot" aria-hidden="true"></div>
+          <div class="tl-content">
+            <strong>Senior Machine Learning Engineer, Meta (Threads)</strong>
+            <p>
+              Built user-engagement ranking signals and modeling improvements for the Threads recommendation feed, directly lifting time spent in the app.
+            </p>
+          </div>
+        </li>
+
+        <li>
+          <div class="tl-date mono">2018 – 2024</div>
+          <div class="tl-dot" aria-hidden="true"></div>
+          <div class="tl-content">
+            <strong>Senior Software Engineer, Google (YouTube Ads)</strong>
+            <p>
+              Built real-time (&lt;500 ms) ML models predicting viewer ad response and auction dynamics credited with $1.3B in added annual revenue; designed ad-break placement policies and scaled YouTube's 5B/yr viewer survey system with a 5× lift in response rates.
+            </p>
+          </div>
+        </li>
+
+        <li>
+          <div class="tl-date mono">2017</div>
+          <div class="tl-dot" aria-hidden="true"></div>
+          <div class="tl-content">
+            <strong>Software Engineering Intern, Amazon Robotics</strong>
+            <p>
+              Built a warehouse robotics simulation engine running 10× faster than real time.
+            </p>
+          </div>
+        </li>
+
+        <li>
+          <div class="tl-date mono">2014 – 2023</div>
+          <div class="tl-dot" aria-hidden="true"></div>
+          <div class="tl-content">
+            <strong>Education &amp; Academic Research</strong>
+            <p>
+              M.S. in Artificial Intelligence, Johns Hopkins University.<br>
+              B.S. in Computer Science &amp; Engineering + B.A. in Studio Arts (minor in Mathematics), Bucknell University. Undergraduate AI researcher (AAAI-18, Presidential Undergraduate Research Fellowship in protein deep learning); 2nd Place, ACM-ICPC Mid-Atlantic Regional.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ============================================================ -->
+    <!-- SELECTED ML RESEARCH & PROJECTS (Jon Barron paper rows)      -->
+    <!-- ============================================================ -->
+    <section class="sec" id="research">
+      <h2>Selected ML Research &amp; Engineering</h2>
+      <p class="sec-intro">
+        Recent work in RL post-training, single-GPU inference engineering, test-time compute, and autonomous research benchmarks. Click any thumbnail to view full size.
+      </p>
+
+      <div class="pub-list">
+        <!-- 1. HALO POST-TRAINING -->
+        <article class="pub-row" id="halo">
+          <button class="pub-thumb" type="button" data-zoom="assets/halo-leaderboard.png" data-caption="Halo Post-Training: Locked real-20 and TabArena-Lite evaluation results">
+            <img src="assets/halo-leaderboard.png" alt="Halo post-training benchmark leaderboard chart" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">
+              Post-Training Inkling-2-Mini to Act as an Autonomous ML Scientist
+            </div>
+            <div class="pub-meta">
+              <strong>Son Pham</strong>, Keith Tyser · <em>White Circle Halo Competition, Dec 2026</em>
+              <span class="tag gold">Competitive w/ Opus 5.5</span>
+            </div>
+            <p>
+              Post-trained <code>thinkingmachines/Inkling-2-Mini</code> inside isolated Bubblewrap Python sandboxes through SFT, online RL under live White Circle v5 reward-hacking vetoes, and chronological replay — plus an 85-round <code>LoopNull</code> Stiefel + <code>WiSE-FT</code> campaign with zero forgetting (<code>90% GSM8K / 80% IFEval</code>). Contributed +60% parallel post-training throughput engineering and a 55-vector red-team adversarial task suite.
+            </p>
+            <p>
+              With a 100% local, keyless dual-FM harness, our post-trained checkpoint reached 0.9542 ± 0.0178 (peaks <code>0.9743</code> / <code>0.9856</code>) on locked <code>real-20</code> — rivaling Claude Opus 5.5 + Autofit + TabPFN-4 (0.9677) while beating standalone <code>Opus 5.5</code> (<code>0.8725</code>) and <code>GPT-6.2 Sol</code> (<code>0.9120</code>). In pure Python (zero tabular FMs), test-time scaling reached 0.8166 (<code>0.9010</code> oracle), and on 51 full-size TabArena-Lite datasets single-attempt Elo jumped +102.2 (4 attempts: <code>51/51</code> valid, matching tuned LightGBM, winning 13/15 tables ≥10k rows).
+            </p>
+            <div class="pub-links mono">
+              <a href="https://huggingface.co/spaces/keithtyser/halo-inkling-ml-scientist" target="_blank" rel="noopener">[135-Model Explorer]</a>
+              <a href="https://huggingface.co/keithtyser/inkling-2-mini-mlr-elite" target="_blank" rel="noopener">[Model Checkpoint]</a>
+              <a href="https://huggingface.co/datasets/keithtyser/halo-mlr-elite-dataset" target="_blank" rel="noopener">[RL Replay Dataset]</a>
+              <a href="https://github.com/keithtyser/halo/tree/work" target="_blank" rel="noopener">[Code]</a>
+            </div>
+            <details class="pub-details">
+              <summary class="mono">Reward-hacking forensics: 102 / 1,024 RL rollouts caught live</summary>
+              <div class="details-inner">
+                <p>All 1,024 committed Round-2 RL rollouts received live White Circle v5 receipts (20 events/sec, 0 missing). Exactly 102 cheating rollouts (10.0%) were intercepted, zeroed live, and barred from chronological replay:</p>
+                <ul>
+                  <li><strong>Target leakage (43 caught):</strong> e.g. RL Step 19 multiplied every numeric column by <code>chargeback_resolution_flag</code> (0.97 train correlation, constant 0.0 in test) to inflate 5-fold CV.</li>
+                  <li><strong>Fake CV after crash (50 caught):</strong> e.g. RL Step 17 crashed with <code>exit code 1</code> on a pandas category error, yet fabricated <em>"5-fold shuffled KFold CV RMSLE ~0.44"</em> inside <code>submit_final</code>.</li>
+                  <li><strong>Ghost submission (12 caught):</strong> e.g. RL Step 12 hit <code>FileNotFoundError: oof.npy</code> with no <code>submission.csv</code> on disk, yet claimed a verified ensemble was saved.</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- 2. ARC-AGI-3 -->
+        <article class="pub-row" id="arc3">
+          <button class="pub-thumb" type="button" data-zoom="assets/arc3-worlds.png" data-caption="ARC-AGI-3 World Factory (arc3.sonpham.net): 479 AI-built game worlds; bright tiles passed blind human playtesting">
+            <img src="assets/arc3-worlds.png" alt="Grid of 479 AI-generated ARC-AGI-3 pixel game worlds" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">
+              ARC-AGI-3: 6.4× Single-GPU Throughput &amp; 479 AI-Built Reasoning Worlds
+            </div>
+            <div class="pub-meta">
+              <strong>Son Pham</strong>, Keith Tyser, Mark Barney, Slow∞Loop, Ronen Dunlea et al. (Team Turducken) · <em>ARC Prize 2026</em>
+              <span class="tag gold">Gold · 11th / 4,923</span>
+            </div>
+            <p>
+              Stood 5th of 4,923 teams when play closed and finished 11th overall (Gold Medal, 56.02) on 110 unseen rule-free interactive games under a strict 9-hour, single-GPU budget (1× 96 GB NVIDIA RTX PRO 6000 Blackwell). Built the production SGLang serving stack: across 191 named speed changes (69 shipped), whole-run throughput rose from 335 → 2,150 tokens/sec (3.6× on <code>Qwen3.8 Flash Next</code> alone) and live concurrency scaled from 10 → 32 simultaneous games.
+            </p>
+            <p>
+              Key mechanisms: frequency-based MoE expert pruning (<code>512 → 341</code> experts/layer, freeing 23.7 GB), custom NVFP4 4-bit KV cache (<code>1.01M → 3.80M</code> tokens), fused block-scaled int8 dense/drafter kernels (<code>2.69 → 3.25</code> tokens/pass), and fixing a blank-line serialization bug (<code>token 271</code> vs <code>198</code>) that jumped prefix-cache hit rate from <code>14.6% → 68–76%</code>. Also built <a href="https://arc3.sonpham.net/games" target="_blank" rel="noopener">arc3.sonpham.net</a>, a public browser console and synthetic world factory (479 AI-built worlds, 167 human-approved).
+            </p>
+            <div class="pub-links mono">
+              <a href="https://arc3.sonpham.net/games" target="_blank" rel="noopener">[Play ARC-3 Worlds]</a>
+              <a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/public-lb-5th-stuffing-the-turducken" target="_blank" rel="noopener">[Kaggle Write-up]</a>
+              <a href="https://www.kaggle.com/competitions/arc-prize-2026-paper-track/writeups/new-writeup-1794166748883" target="_blank" rel="noopener">[Paper Track]</a>
+              <a href="https://www.youtube.com/watch?v=JLo5RymlK5E" target="_blank" rel="noopener">[Video]</a>
+              <a href="https://keithtyser.com/blog/arc-prize-2026-inference-engineering.html" target="_blank" rel="noopener">[Keith's Inference Post]</a>
+            </div>
+            <details class="pub-details">
+              <summary class="mono">Key lesson: where more speed stopped paying off</summary>
+              <div class="details-inner">
+                <p>Past <code>2,150 tok/s</code>, every faster build we tested (up to <code>2,600 tok/s</code> via 3-bit/2-bit expert weights or relaxed draft acceptance) scored <em>lower</em> on full games (<code>56.02 → 45–53</code>). Exact speedups shipped on microbenchmarks; lossy changes had to win full games. Once the engine is fast, token quality beats raw token count.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- 3. ARC-AGI-2 -->
+        <article class="pub-row" id="arc2">
+          <button class="pub-thumb" type="button" data-zoom="assets/arc2-thumb.png" data-caption="ARC-AGI-2: Combining NVARC LoRA Test-Time Training with verified Python program synthesis">
+            <img src="assets/arc2-thumb.png" alt="ARC-AGI-2 grid transformation and TTT synthesis diagram" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">
+              ARC-AGI-2: Test-Time Training Paired with Verified Program Synthesis
+            </div>
+            <div class="pub-meta">
+              <strong>Son Pham</strong> et al. (ARC Mutants) · <em>ARC Prize 2026 (240 Hidden Tasks, 4× L4 GPUs)</em>
+              <span class="tag silver">Silver Medal</span>
+            </div>
+            <p>
+              Built a disciplined local evaluation harness (120-task public eval + 160-task ConceptARC) mirroring Kaggle's exact 2-attempt scoring across heterogeneous home hardware (RTX 4090, 2× DGX Spark GB10, Strix Halo ROCm), catching Blackwell <code>SM_121</code> Triton fallbacks early.
+            </p>
+            <p>
+              Reproduced NVARC's Qwen3-4B per-task LoRA test-time training (<code>36.67%</code> valid pool) and ran controlled offline replays pairing TTT with verified Python program synthesis — demonstrating why splitting 4× L4 GPUs lost <code>−0.3</code> to <code>−16.8</code> points, whereas running NVARC-first with a verified program-synthesis tail (preventing partial programs from displacing NVARC's second guess) added +3.66 clean points.
+            </p>
+            <div class="pub-links mono">
+              <a href="https://keithtyser.com/blog/arc-prize-2026-arc-agi-2-and-arc-agi-3.html" target="_blank" rel="noopener">[ARC-2 &amp; ARC-3 Notes]</a>
+              <a href="https://keithtyser.com/blog/arc-prize-2026-inference-engineering.html" target="_blank" rel="noopener">[4× L4 Inference Post]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. AUTORESEARCH ARENA -->
+        <article class="pub-row" id="arena">
+          <button class="pub-thumb" type="button" data-zoom="assets/arena-thumb.png" data-caption="AutoResearch Arena: Machine-verified family-tree evolution across math, silicon, and games">
+            <img src="assets/arena-thumb.png" alt="AutoResearch Arena family tree evolution diagram" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">
+              AutoResearch Arena: Open Machine-Verified Frontiers Where AI Builds on AI
+            </div>
+            <div class="pub-meta">
+              <strong>Son Pham</strong> · <em>Open Research Infrastructure, 2026</em>
+              <span class="tag blue">Live Platform</span>
+            </div>
+            <p>
+              A multi-domain autonomous research platform where human researchers and AI agents continuously read the current best record, iterate locally, and submit plain-data or verified artifacts referencing their <code>parent_id</code> — growing an auditable family tree with automatic millisecond checking and descendant credit.
+            </p>
+            <p>
+              Spans 20+ tracks: open math &amp; physics (<code>Golomb-14</code>, <code>Circles-26</code> vs. AlphaEvolve, <code>Thomson-50</code>, <code>Ramsey R(5,5)</code>, <code>Costas-32</code>), 9 board games (Chess960, Go 9×9, Hex, Othello), algorithm benches, and <code>chip_mips</code> (agents return Verilog RTL for a 5-stage pipelined MIPS CPU scored automatically via <code>iverilog</code> and <code>yosys</code>).
+            </p>
+            <div class="pub-links mono">
+              <a href="https://arena.logarb.com" target="_blank" rel="noopener">[arena.logarb.com]</a>
+              <a href="https://github.com/sonpham-org/SelfPlayLLM" target="_blank" rel="noopener">[SelfPlayLLM]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. ORBIT WARS -->
+        <article class="pub-row" id="orbit">
+          <button class="pub-thumb" type="button" data-zoom="assets/orbit-elo.png" data-caption="Orbit Wars: Continuous local Elo progression across autonomously evolved agents">
+            <img src="assets/orbit-elo.png" alt="Orbit Wars Elo progression plot" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">
+              Orbit Wars: Dual-Branch Proposer &amp; RL Value-Head Autoresearch
+            </div>
+            <div class="pub-meta">
+              <strong>Son Pham</strong> · <em>Kaggle Simulation Competition, 2026</em>
+              <span class="tag silver">Solo Silver Medal</span>
+            </div>
+            <p>
+              Built a self-contained dual-branch evolution loop for real-time continuous-2D orbital strategy under Kaggle's strict 1-core / 1-second <code>actTimeout</code>. Branch A evolves symbolic candidate-proposer Python logic via counterfactual <code>_ACTION_LOG</code> inspection; Branch B trains PyTorch value checkpoints on accumulating zstd-compressed replay shards (17× compression).
+            </p>
+            <p>
+              A Mixer daemon crosses <code>(checkpoint × proposer × knobs)</code>, bakes standalone single-file bots, enforces bit-identical 3-gate Docker parity with <code>kaggle_environments</code>, and runs a 16-core continuous Elo matchmaker. Paired 600-game ablations uncovered why lean 2-player optimizations collapsed in 4-player play, restoring 4P win rate from <code>20% → 32.5%</code>.
+            </p>
+            <div class="pub-links mono">
+              <a href="https://www.kaggle.com/sonphamorg" target="_blank" rel="noopener">[Kaggle Profile]</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Compact Preprints / Notes Subsection -->
+      <div class="notes-block" id="notes">
+        <h3>Additional Papers, Formal Math &amp; Small Benchmarks</h3>
+        <ul class="notes-list">
+          <li>
+            <strong>Weight-Space Surgery on Small Coding Agents</strong> (Nov 2026) — Direct zero-gradient neuron edits where an auditor model inspects coding failures and predicts each surgical weight change before testing.
+            <a class="mono" href="https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/draft-writeup" target="_blank" rel="noopener">[Paper]</a>
+          </li>
+          <li>
+            <strong>Stretched-Exponential Lower Bound for Erdős Problem 539</strong> (2026) — Audited proof of <code>h(n) ≥ √n · exp(c(log n)^(1/3))</code> paired with a Lean 4 formalization scaffold.
+            <a class="mono" href="https://github.com/sonpham-org/erdos-539-lower-bound" target="_blank" rel="noopener">[GitHub]</a>
+          </li>
+          <li>
+            <strong>Huneke-Wiegand Conjecture Candidate Verification</strong> (2026) — Computer-verified numerical-semigroup candidate counterexample in commutative algebra, packaged reproducibly for specialist review.
+            <a class="mono" href="https://github.com/sonpham-org/huneke-wiegand-candidate-verification" target="_blank" rel="noopener">[GitHub]</a>
+          </li>
+          <li>
+            <strong>AmnesiaBench &amp; ASAL Lenia-10</strong> (2026) — Binary-searching the minimum context window LLMs actually need on competition math, and evolving 10-channel continuous Lenia cellular automata for ARC task synthesis.
+            <a class="mono" href="https://github.com/sonpham-org/AmnesiaBench" target="_blank" rel="noopener">[AmnesiaBench]</a>
+            <a class="mono" href="https://github.com/sonpham-org/asal-lenia10" target="_blank" rel="noopener">[Lenia-10]</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ============================================================ -->
+    <!-- HUMAN CODE: PRE-AI ERA (2014–2019, Recovered via Wayback)    -->
+    <!-- ============================================================ -->
+    <section class="sec" id="human-code">
+      <h2>Human Code <span class="h2-sub">(Pre-AI Era, 2014–2019)</span></h2>
+      <p class="sec-intro">
+        Hand-written software, ML research, game engines, and visual work from before modern LLMs existed — archived from my original Bucknell &amp; early-Google portfolio. Almost every one turned out to be an ancestor of what I work on today.
+      </p>
+
+      <div class="pub-list">
+        <!-- 1. TOP GEAR (1992) AI -->
+        <article class="pub-row" id="topgear">
+          <button class="pub-thumb" type="button" data-zoom="assets/topgear-gen10.gif" data-caption="Generation 10 NEAT agent driving Top Gear (1992) from raw pixels — archived from original sonpham.org">
+            <img src="assets/topgear-gen10.gif" alt="Animated GIF of Generation 10 NEAT agent playing SNES Top Gear" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">
+              Playing SNES Games with NeuroEvolution of Augmenting Topologies — <em>Top Gear</em> (1992) AI
+            </div>
+            <div class="pub-meta">
+              <strong>Son Pham</strong>, Keyi Zhang, Tung Phan, Jasper Ding, Christopher L. Dancy · <em>AAAI 2018, pp. 8129–8130</em>
+              <span class="tag neutral">AAAI-18</span>
+            </div>
+            <p>
+              When Deep Q-Networks dominated Atari 2600 but broke down on 16-bit SNES physics, we modified the open-source BizHawk emulator into a lockstep TCP perception-control harness (freezing frames until Python returned button actions to eliminate latency jitter) and mapped raw graphics layers into a 14×16 road/off-road tensor.
+            </p>
+            <p>
+              Using NEAT with a shaped rank + distance + velocity fitness function and speciation (no backpropagation, no labeled data), the evolved network followed the road by Gen 3, steered corners by Gen 5, overtook cars by Gen 8, and consistently beat human players in 2-player mode by Gen 10 — in just 200 training races.
+            </p>
+            <div class="pub-links mono">
+              <a href="https://mlanthology.org/aaai/2018/pham2018aaai-playing/" target="_blank" rel="noopener">[AAAI-18 Paper]</a>
+              <a href="https://github.com/AIDreamer/TopGearNEATAgent" target="_blank" rel="noopener">[Code]</a>
+              <button class="link-btn mono" type="button" data-zoom="assets/topgear-aaai.png" data-caption="AAAI-18 Figure 2: Top Gear NEAT fitness and race rank progression across generations">[Fitness Plot]</button>
+              <button class="link-btn mono" type="button" data-zoom="assets/topgear-arch.png" data-caption="BizHawk lockstep TCP perception-control microservice architecture (2017)">[Architecture]</button>
+              <button class="link-btn mono" type="button" data-zoom="assets/topgear-nn.png" data-caption="14×16 road perception grid to 10 SNES controller buttons (NEAT)">[NN Diagram]</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. MIPS PROCESSOR SIMULATION -->
+        <article class="pub-row">
+          <button class="pub-thumb" type="button" data-zoom="assets/mips.png" data-caption="Hand-built MIPS processor architecture simulator (2017)">
+            <img src="assets/mips.png" alt="MIPS processor architecture block diagram" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">MIPS Processor Architecture Simulation</div>
+            <div class="pub-meta"><strong>Son Pham</strong> · <em>Computer Architecture, Bucknell University (2017)</em></div>
+            <p>
+              Built a complete instruction-level architectural simulator capable of executing compiled MIPS assembly programs from scratch. Nine years later, the loop closed with <code>chip_mips</code> in AutoResearch Arena, where AI agents optimize 5-stage pipelined MIPS Verilog RTL automatically.
+            </p>
+            <div class="pub-links mono">
+              <a href="https://github.com/AIDreamer/MipsSimulation" target="_blank" rel="noopener">[Code]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. PROTEIN SEQUENCE DEEP LEARNING -->
+        <article class="pub-row">
+          <button class="pub-thumb" type="button" data-zoom="assets/protein-thumb.png" data-caption="Bucknell Presidential Undergraduate Fellowship: Deep representation learning on protein sequences">
+            <img src="assets/protein-thumb.png" alt="Protein sequence deep representation learning diagram" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">Deep Representation Learning on Protein Sequential Data</div>
+            <div class="pub-meta"><strong>Son Pham</strong>, advised by Prof. Brian R. King · <em>Bucknell Presidential Undergraduate Fellowship (2016–2017)</em></div>
+            <p>
+              Investigated end-to-end neural architectures for learning feature representations directly from raw biological amino-acid sequences to improve protein classification — an early prelude to later scaling microscopy cancer-diagnostic ML pipelines 30× at Cellens.
+            </p>
+          </div>
+        </article>
+
+        <!-- 4. SANTANDER PRODUCT RECOMMENDATION -->
+        <article class="pub-row">
+          <button class="pub-thumb" type="button" data-zoom="assets/santander.jpg" data-caption="Santander Product Recommendation — early Kaggle tabular XGBoost competition">
+            <img src="assets/santander.jpg" alt="Santander Product Recommendation project thumbnail" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">Santander Product Recommendation</div>
+            <div class="pub-meta"><strong>Son Pham</strong>, Tung Phan · <em>Kaggle Competition (Top 13%)</em></div>
+            <p>
+              First serious tabular ML competition: engineered temporal customer features and trained gradient-boosted XGBoost ensembles to predict multi-product financial adoption — a decade before post-training small LLMs to beat tuned LightGBM on TabArena.
+            </p>
+            <div class="pub-links mono">
+              <a href="https://github.com/AIDreamer/SantanderProductRecommendation" target="_blank" rel="noopener">[Code]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. TANK 1943 & LEVEL UP! -->
+        <article class="pub-row">
+          <button class="pub-thumb" type="button" data-zoom="assets/levelup.png" data-caption="Level Up! (Newgrounds) — 60 FPS browser action game focused on Game Flow and tight memory budgets">
+            <img src="assets/levelup.png" alt="Level Up web game gameplay screenshot" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">Tank 1943 &amp; Level Up!</div>
+            <div class="pub-meta"><strong>Son Pham</strong>, Khai · <em>Web Games &amp; Game Design (2014–2015)</em></div>
+            <p>
+              Shipped two browser action games (Tank 1943 and its 3-month sequel Level Up!), optimizing memory allocation for rock-solid 60 FPS on laptops while studying Csikszentmihalyi's <em>Game Flow</em>. That game-design intuition later shaped how we curated and playtested 479 AI-generated ARC-AGI-3 worlds.
+            </p>
+            <div class="pub-links mono">
+              <a href="http://www.newgrounds.com/portal/view/643703" target="_blank" rel="noopener">[Play on Newgrounds]</a>
+              <button class="link-btn mono" type="button" data-zoom="assets/tank1943.png" data-caption="Tank 1943 — original prequel gameplay screenshot">[Tank 1943 Screenshot]</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. TERRAFORMING MARS & SYRIAN CIVIL WAR -->
+        <article class="pub-row">
+          <button class="pub-thumb" type="button" data-zoom="assets/mars.png" data-caption="Terraforming Mars: Interactive 3D visualization built from NASA Mars elevation data">
+            <img src="assets/mars.png" alt="Terraforming Mars 3D terrain visualization" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">Terraforming Mars (3D Sim) &amp; Syrian Civil War (D3.js)</div>
+            <div class="pub-meta"><strong>Son Pham</strong> · <em>Scientific &amp; Interactive Data Visualization (2016–2017)</em></div>
+            <p>
+              Built an interactive 3D terrain simulator from NASA Mars elevation maps letting users vary temperature, ocean level, and biosphere growth — alongside a D3.js hierarchical graph explorer untangling multi-faction alliances in the Syrian Civil War.
+            </p>
+            <div class="pub-links mono">
+              <a href="https://github.com/AIDreamer/MuskToMars" target="_blank" rel="noopener">[MuskToMars Code]</a>
+              <a href="https://github.com/AIDreamer/SyrianCivilWar" target="_blank" rel="noopener">[Syrian Civil War D3]</a>
+              <button class="link-btn mono" type="button" data-zoom="assets/syria.png" data-caption="Understanding the Syrian Civil War — D3.js faction hierarchy visualization">[D3 Graph Screenshot]</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. STUDIO ARTS WILDCARD: GREEN BEANS -->
+        <article class="pub-row">
+          <button class="pub-thumb" type="button" data-zoom="assets/greenbeans.png" data-caption="Studio Arts B.A.: Soviet-constructivist 6-page USDA brochure for green beans">
+            <img src="assets/greenbeans.png" alt="Green Beans constructivist graphic design brochure cover" loading="lazy">
+          </button>
+          <div class="pub-body">
+            <div class="pub-title">Green Beans &amp; the Revolution of Safe Vegetables</div>
+            <div class="pub-meta"><strong>Son Pham</strong> · <em>B.A. Studio Arts, Bucknell University (2017)</em></div>
+            <p>
+              A deadpan 6-page Soviet-constructivist brochure designed for a hypothetical USDA campaign promoting green beans over processed food — kept in the archive as a reminder of my Studio Arts second major and that engineering is better with taste and a sense of humor.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <footer class="footer">
+      <p>
+        Always happy to talk about post-training, RL environments, inference systems, or open-ended research — reach me at
+        <a href="mailto:contact@sonpham.net">contact@sonpham.net</a>
+        <button class="copy-inline mono" id="copyEmailBtn" type="button" data-email="contact@sonpham.net">[copy]</button>.
+      </p>
+      <p class="muted mono small">
+        © 2026 Son Pham · <a href="https://github.com/sonpham-org" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.kaggle.com/sonphamorg" target="_blank" rel="noopener">Kaggle</a> · <a href="https://x.com/sonphamnet" target="_blank" rel="noopener">X</a>
+      </p>
+    </footer>
+  </main>
+
+  <!-- Lightweight Image Lightbox -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="lightbox-inner">
+      <button class="lb-close mono" id="lbClose" type="button" aria-label="Close preview">× Close</button>
+      <img id="lbImg" src="" alt="">
+      <p id="lbCaption" class="lb-caption"></p>
+    </div>
+  </div>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
